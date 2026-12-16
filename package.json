@@ -1,0 +1,20 @@
+{
+  "name": "@jason1258t/mc-structure-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Чтение и редактирование NBT-структур Minecraft и обработка материалов схем.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jason1258t",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jason1258t/mc-structure-tools.git"
+  },
+  "homepage": "https://github.com/Jason1258t/mc-structure-tools#readme",
+  "bugs": {
+    "url": "https://github.com/Jason1258t/mc-structure-tools/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
