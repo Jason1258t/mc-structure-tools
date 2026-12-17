@@ -2,10 +2,9 @@
  * Файл схемы (.nbt) с заменами блоков и формой — то, что сайт отдаёт кнопкой «Скачать» и хранит в библиотеке
  * (`schematics`: replace + shape). Подбор замен (fuse.js, Gemini) остаётся в schematic.ts.
  *
- * Импорт только nbt.ts (с расширением .ts) и только стираемый TS: модуль запускает и сайт, и Node
- * (`import '@tfc/core/schematicFile'`) — сервер сборки и программа tfc собирают тот же файл, что и сайт.
+ * Импорт только nbt.ts и только стираемый TS: модуль запускает и сайт, и Node.
  */
-import { readNbt, T, writeNbt, type Compound, type ParsedNbt, type Tag } from './nbt.ts';
+import { readNbt, T, writeNbt, type Compound, type ParsedNbt, type Tag } from './nbt.js';
 import {
   filledMaterials,
   hasPairRules,
@@ -14,8 +13,8 @@ import {
   plainRules,
   resolvePairs,
   type ResolvedPairs,
-} from './copycatPairs.ts';
-import { COPYCAT_BASE, fixBlockData, replaceCopycatMaterials } from './schematicBlockFixes.ts';
+} from './copycatPairs.js';
+import { COPYCAT_BASE, fixBlockData, replaceCopycatMaterials } from './schematicBlockFixes.js';
 
 export { COPYCAT_BASE };
 

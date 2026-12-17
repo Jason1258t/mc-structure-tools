@@ -1,9 +1,9 @@
 /**
  * Правки данных блок-сущностей (nbt блока схемы), без которых файл не загрузится в игре. Правило — модулем на мод:
  * id блока (уже после замен) и его nbt → новое nbt, null — убрать данные, undefined — не трогать.
- * Модуль запускают и сайт, и Node (через schematicFile.ts) — импорт только nbt.ts с расширением, стираемый TS.
+ * Модуль запускают и сайт, и Node (через schematicFile.ts) — импорт только nbt.ts, стираемый TS.
  */
-import { T, type Compound, type Tag } from './nbt.ts';
+import { T, type Compound, type Tag } from './nbt.js';
 
 type BlockFix = (name: string, nbt: Compound) => Compound | null | undefined;
 

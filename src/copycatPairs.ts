@@ -3,10 +3,10 @@
  * не встречается, поэтому пара лежит в тех же списках замен { from, to }, что и обычные блоки (библиотека, избранное).
  * Пара в from — только такие копикаты, пара в to — поставить копикат с этим материалом.
  *
- * Импорт только nbt.ts и schematicBlockFixes.ts с расширением, стираемый TS: модуль запускают и сайт, и Node.
+ * Импорт только nbt.ts и schematicBlockFixes.ts, стираемый TS: модуль запускают и сайт, и Node.
  */
-import { T, type Compound, type NbtRoot, type Tag } from './nbt.ts';
-import { COPYCAT_BASE, copycatSlots, replaceCopycatMaterials } from './schematicBlockFixes.ts';
+import { T, type Compound, type NbtRoot, type Tag } from './nbt.js';
+import { COPYCAT_BASE, copycatSlots, replaceCopycatMaterials } from './schematicBlockFixes.js';
 
 const SEP = '+';
 /** То же значение, что REMOVE в schematicFile.ts (он импортирует этот модуль) */
