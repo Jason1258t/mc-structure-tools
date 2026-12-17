@@ -31,10 +31,7 @@ describe('readNbt / writeNbtRaw (круговая поездка, без gzip)',
 
   it('вложенный compound и список', async () => {
     const root: NbtRoot = compound([
-      [
-        'nested',
-        { type: T.Compound, value: new Map([['inner', { type: T.Int, value: 7 }]]) },
-      ],
+      ['nested', { type: T.Compound, value: new Map([['inner', { type: T.Int, value: 7 }]]) }],
       [
         'list',
         {
