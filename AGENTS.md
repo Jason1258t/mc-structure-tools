@@ -1,6 +1,6 @@
 # mc-structure-tools — agent notes
 
-This repository is the destination for the independent package `@jason1258t/mc-structure-tools`. It starts with package metadata; do not treat it as a complete migrated implementation.
+This repository is the destination for the independent package `@jason1258t/mc-structure-tools`. It contains the canonical NBT and schematic implementation; provenance is in SOURCE.md.
 
 ## Workflow
 

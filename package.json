@@ -1,7 +1,6 @@
 {
   "name": "@jason1258t/mc-structure-tools",
   "version": "0.1.0",
-  "private": true,
   "description": "Чтение и редактирование NBT-структур Minecraft и обработка материалов схем.",
   "type": "module",
   "license": "MIT",
@@ -38,7 +37,8 @@
     "lint": "oxlint src",
     "format:check": "prettier --check .",
     "check": "npm run build && npm run lint && npm run format:check",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "test": "node --test test/*.test.ts"
   },
   "devDependencies": {
     "oxlint": "1.98.0",
